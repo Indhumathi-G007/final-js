@@ -51,7 +51,7 @@ function loadQuiz() {
   student.selectedQuestions = selected;
 }
 
-function submitQuiz() {
+function submitQuiz() {  
   let form = document.getElementById("quizForm");
   let score = 0, answers = [];
 
